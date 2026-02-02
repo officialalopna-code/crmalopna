@@ -34,7 +34,7 @@
       <div class="collapse navbar-collapse" id="navbarResponsive">
         <ul class="navbar-nav ml-auto">
           <li class="nav-item">
-            <a class="nav-link" href="registration.php">User Sign Up</a>
+            <a class="nav-link" href="registration.php">User Sign Upsssss</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="login.php">User Log In</a>
